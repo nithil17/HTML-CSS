@@ -1,0 +1,1036 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #121212;
+    background-image: radial-gradient(circle at center, #0e0d0db9, rgb(14, 13, 13) 100%);
+    color: rgb(233, 223, 238);
+    line-height: 1.5;
+}
+
+body.dark-mode {
+  background-color:#f9f9f9a4 ;
+  color: #121212;
+  background-image: linear-gradient(to bottom, rgb(112, 96, 116) ,#2b2a2c  100%);
+
+}
+
+/* Dark mode toggle for nav */
+body.dark-mode .navbar {
+  border-color: #e5e5e5;
+}
+
+body.dark-mode .navbar nav {
+  background-color: #c4b6b6;
+  box-shadow: 0 2px 5px grey ;
+}
+
+body.dark-mode .navbar .navlinks li a{
+    color: #020617;
+}
+
+
+#toggle-mode{
+    
+    background-color: #53525269;
+}
+
+#toggle-mode:hover {
+    box-shadow: 0px 0px 10px 3px #a000fd;
+    background-color: #53525269;
+}
+
+h1 {
+    padding: 10px;
+    font-family: 'Trebuchet MS';
+    font-size: 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;              /* controls space between words */
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.logo .first {
+    background-color: #910ce97c; 
+    border-radius: 3px ; 
+    padding: 0 7px; /* or your accent color */
+}
+
+.logo .first:hover {
+    box-shadow: 0px 0px 10px 3px #a000fd;
+    
+}
+
+
+
+header h2 {
+    font-family:  sans-serif;
+    font-size: 35px;
+}
+
+article h2 {
+    font-family:  sans-serif;
+    font-size: 35px;
+}
+article h3 {
+    font-family:  sans-serif;
+    font-size: 30px;
+}
+.navbar{
+    top: 0;
+    z-index: 1000;
+    height: 5rem;
+    position: sticky;
+    align-items: center;
+    /* justify-content: space-between; */
+    display: flex;
+    width: 100%;
+    border: 1px solid rgb(36, 35, 35);
+    gap: 5px;
+}
+
+
+.navbar nav{
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    background-color: rgb(36, 35, 35);
+    min-height: 100px;
+}
+
+
+
+.navlinks {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    /* margin-left: auto; */
+}
+
+.navlinks ul{
+    display: flex;
+    padding: 10px;
+    border-radius: 5px;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.navlinks a:hover{
+    background-color: plum;
+    transition: 0.3s;
+}
+
+
+
+nav button{
+    width: 50px;
+    height: 50px;
+    border: none;
+    padding: 5px;
+    background-color: #83838300;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.ham-menu{
+    display: none;
+    font-size: 26px;
+    color: white;
+}
+
+
+.navlinks a {
+    text-decoration: none;
+    border: 2px hidden plum;
+    background-color: #910ce97c;
+    color: rgb(233, 223, 238);
+    padding: 15px;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+@media (max-width:1200px){
+
+   
+    .ham-menu {
+        display: block;
+    }
+
+    .navbar nav {
+    background-color: rgb(36, 35, 35);
+  }
+    .navlinks {
+        position: absolute;
+        top: 70px;
+        left: 0px; 
+        background-color:  #121212;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 20px 0;
+        /* hidden by default */
+        display: none;
+    }
+
+    
+
+    .navlinks.show{
+        display: flex;
+    }
+
+    /* 🔥 FULL RESET of desktop button styles */
+    
+
+    nav .navlinks a {
+        display: block;
+        width: 100%;
+        padding: 14px 24px;
+        text-align: left;
+        background: none;
+        /* background-color: #6b21a8; */
+        /* border-radius: 8px; */
+        /* border-bottom: 1px solid rgba(255,255,255,0.1); */
+        
+    }
+
+    body.dark-mode .navbar .navlinks {
+        background-color: #07060680;
+        box-shadow: 0 2px 5px grey ;
+    } 
+    .navlinks li {
+        
+        width: 100%;
+        
+    }
+}
+
+#home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 50vw;
+    padding: 4rem 2rem;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    
+}
+
+#home article{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    text-align: center;
+    border:  hidden;
+    justify-content: center;
+    
+}
+
+
+
+#home img:hover {
+    transform:scale(1.1);
+    transition: 0.4s;
+}
+
+
+.social-links a:hover {
+    background: #fef8ff;
+    color : #020617;
+    
+}
+
+.social-links a {
+    border: 3px ;
+    padding: 15px;
+    text-align: center;
+    margin: auto;
+    
+}
+
+.social-links {
+    justify-content: space-around;
+    display: inline-block;
+    
+}
+
+.btn {
+    padding: 10px;
+    background-color: #910ce97c;
+    color: rgb(233, 223, 238);;
+    text-decoration: none;
+    border-radius: 20px;
+    margin: auto;
+    font-family: sans-serif;
+   
+}
+
+.btn:hover {
+    transition: 0.1s;
+    box-shadow: 0 0 18px #9a02ff7c;
+    transform: translateY(3px);
+}
+
+#home figure{
+    display: flex;
+    justify-content: center;
+    
+}
+
+#home img {
+  width: 50%;
+  height: 2%;
+  border-radius: 20px;
+  border: 1px solid white;
+  justify-content: center;
+  animation: abovebelow 1s ease-in-out infinite;
+}
+
+@keyframes abovebelow {
+    0% {
+        transform: translateX(0px);
+    }
+    50% {
+        transform: translateY(50px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  
+}
+
+/* links css */
+.social-links {
+  display: flex;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.social-links .icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  align-items: center;
+  border-radius: 50%;
+  border: 2px solid #910ce9;
+  color: #910ce9;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  justify-content: center;
+}
+
+.social-links .icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.social-links .icon:hover {
+  background: rgba(245, 233, 253, 0.486);
+  color: #0f172a;
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.7);
+  transform: translateY(-3px);
+}
+
+/* ends here */
+
+/* About section */
+#about {
+    
+    position: relative;
+    display: grid;
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    justify-content: center;
+    background-position: center;
+    grid-auto-rows: min-content;
+    gap: 16px;
+    padding-bottom: 20px;
+    box-shadow: 0px 1px 7px 0px gray;
+    
+    /* box-shadow: 0px 0px  ; */
+}
+
+
+#about::before{
+    position:absolute;
+    display: block;
+    content:"";
+    opacity: 0.4;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(images/for_bg.jpg);
+    background-size:cover;
+    
+
+}
+
+#about > *{
+    position: relative;
+    z-index: 1;
+}
+
+
+#about h2 {
+  font-size:xx-large;
+  padding-top: 10px;
+  margin-left: 10px;
+}
+
+#about img {
+    
+    width: 20%;
+    border-radius: 15px;
+    margin-left: 5%;
+    max-height: 400px;
+}
+
+#about article {
+   
+    justify-content: space-around;
+    width: 90%;
+    font-size: 20px;
+    line-height: 1.5;
+    font-family:  'Lucida Sans Unicode';
+    margin-left: 2%;
+    border: 2px solid wheat;
+}
+
+.more-text {
+    display: none;
+}
+
+#togle {
+    display: none;
+}
+
+#togle:checked ~ .more-text{
+    display: inline;
+}
+
+.btnn::after {
+    content: "Read More";
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#togle:checked ~ .btnn::after{
+    content: "Read Less";
+}
+
+
+
+#skills {
+    display: grid;
+    width: 100%;
+    padding: 0 8vw;          /* 👈 RESPONSIVE side margin */
+    box-sizing: border-box;
+    padding: 20px;
+    box-shadow: 0px 1px 7px 0px gray;
+}
+
+
+/* progress bar */
+.progress {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px; 
+    justify-items: center; 
+    padding-bottom: 20px;  /* center cards in columns */   
+    /* margin-left: 20%; */
+}
+
+
+.progress li {
+    list-style: none;
+    width: 300px;
+    height: 300px;
+    background-image: linear-gradient(to bottom, rgb(32, 24, 34), rgb(66, 65, 66) );  
+    position: relative;
+    box-shadow: 10px 10px 10px -5px rgb(22, 21, 22);
+}
+.out-circle {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress li .out-circle {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-ring {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #a11afcef calc(var(--value) * 3.6deg),
+        #eee 0
+    );
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-ring::before {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    background: white;
+    border-radius: 50%;
+}
+
+
+
+.title {
+    position: absolute;
+    top: 35px;
+    left: 30px;
+    color: rgb(189, 171, 171);
+}
+
+.progress li .title {
+    position: absolute;
+    top: 18px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+}
+
+.percent-text {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(182, 153, 153);
+    font-weight: bold;
+}
+
+.progress-ring .fill {
+    position: absolute; /* sits above ::before */
+    font-size: 28px;
+    font-weight: 700;
+    color: #3b82f6; /* blue like reference image */
+    justify-content: center;
+    align-items: center;
+    inset: 18px;  
+    display: flex;
+}
+
+#services {
+    display: grid;
+    /* 4 equal columns */
+    grid-template-columns: repeat(4, 1fr);
+    /* Row 1 for header, Row 2 for cards */
+    grid-template-rows: auto minmax(0, 1fr); 
+    margin: auto;  
+    gap: 20px; /* Optional: adds space between cards */
+    padding: 20px;
+    box-shadow: 0px 1px 7px 0px gray;
+}
+
+#services header {
+    /* Starts at col 1, ends at the very last line (-1) */
+    grid-column: 1 / 5; 
+    grid-row: 1;
+    /* text-align: center; */
+}
+
+
+#services .card{
+    display: flex;
+    flex-direction: column;
+    background-color: #06142b;
+    width: 350px;
+    min-width: 100%;
+    height: 65vh;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    align-items: center;
+    border-radius: 7%;   
+}
+
+
+#services .card:hover {
+
+    box-shadow: 0px 0px 5px 5px #ad00fd;
+}
+
+
+.card img {
+  width: 105%;
+  height: 65%;
+  object-fit: cover; /* Stretches the image to fill space without distortion */
+  display: block;
+  opacity: 0.77; /* Makes the entire image lightly transparent */
+  border-radius: 10%;
+  box-shadow: 0px 0px 3px #04142e00;
+
+}
+
+.ser-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card a {
+    margin-top: auto;
+    padding: 10px;
+    text-decoration: none;
+    color: rgb(233, 223, 238);
+    font-family: sans-serif;
+    font-size: 20px;
+    border-radius: 50%;
+    background-color: rgb(61, 53, 66);
+    margin-bottom: 10px;
+}
+
+#services .card p {
+  color: #f9f9f9;
+  font-family: sans-serif;
+
+}
+
+.gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Apply a gradient that fades from transparent (top) to dark (bottom) */
+  background: radial-gradient(circle at center, rgba(14, 13, 13, 0.945), rgba(114, 51, 143, 0.185) 100%);
+  /* Ensure the gradient sits on top of the image */
+  z-index: 1; 
+  pointer-events: none;
+
+}
+
+.gradient-overlay p {
+    margin-top: 220px;
+    padding: 5px
+}
+
+.gradient-overlay h3{
+    margin-top: 20px;
+    
+}
+
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    grid-template-rows: auto minmax(3, 1fr); 
+    width: 100%;  
+    margin: auto;
+    gap: 20px;
+    overflow: auto;
+    justify-items: center;
+    padding: 20px;
+    box-shadow: 0px 1px 7px 0px gray;
+}
+
+
+#projects header{
+    justify-self: start;
+    grid-column: 1/5;
+    grid-row: 1;
+}
+
+#projects .project-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    height: 75vh;
+    background-color: #0f172a;
+    overflow: hidden;
+    padding-bottom: 0px;
+    transition: transform 1s;
+    transform-style: preserve-3d; /* Required for 3D stacking */
+    cursor: pointer;
+    border-radius: 10px;
+    /* opacity: 0.5; */
+}
+
+
+.project-card:nth-of-type(1):hover {   
+    transform:scale(1.2);   
+}
+
+.project-card:nth-of-type(2):hover {   
+    transform: rotateY(360deg);
+}
+.project-card:nth-of-type(3):hover {   
+    transform:translateY(-15px);
+}
+.project-card:nth-of-type(4):hover {   
+    transform: rotateX(360deg);
+
+}
+
+.project-card:nth-of-type(5):hover {   
+    box-shadow: 3px 3px 5px #ad00fd;
+}
+
+#projects .project-card:nth-of-type(6):hover {   
+    animation: autoFlip 2s ease-in-out infinite;
+    /* Optional: Ensure box-shadow stays visible during flip */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Define the specific flip movement */
+@keyframes autoFlip {
+    0% {
+        transform: rotateZ(0deg);
+    }
+    50% {
+        transform: rotateZ(180deg);
+    }
+    100% {
+        transform: rotateZ(360deg);
+    }
+}
+
+
+
+
+#projects .project-card:nth-of-type(7):hover {   
+    animation: leftright 2s ease-in-out infinite;
+    
+}
+
+@keyframes leftright {
+    0% {
+        transform: translateX(0px);
+    }
+    50% {
+        transform: translateX(50px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+#projects .project-card:nth-of-type(8):hover {   
+    animation: leftright2 1s ease-in-out infinite;
+    
+}
+
+@keyframes leftright2 {
+    0% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(30px, -30px); /* Top Right */
+    }
+    50% {
+        transform: translate(0, -60px);   /* Top Center */
+    }
+    75% {
+        transform: translate(-30px, -30px); /* Top Left */
+    }
+    100% {
+        transform: translate(0, 0);       /* Back to start */
+    }
+}
+
+#contact {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+    width: 100%;
+    height: 50vw;
+    margin: auto;
+    justify-items: center;
+     padding: 20px;
+    box-shadow: 0px 1px 7px 0px gray;
+}
+
+#contact header{
+    justify-self: left;
+    max-height: 100px;
+}
+
+#contact form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 0 3vw;
+    
+    justify-content: flex-start;
+    gap: 40px;
+    margin-top: 50px;
+    
+}
+
+.inputs {
+    width: 100%;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #d1c7d3;
+}
+
+input.inputs {
+    height: 50px;
+}
+
+#contact form label{
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+/* Specifically style the message box */
+textarea.inputs {
+    height: 300px;
+    padding-top: 10px; /* Keeps text from touching the top edge */
+    resize: vertical;  /* Allows user to stretch it if they need more room */
+}
+
+#contact form button { 
+    padding: 10px;
+    background-color: #910ce97c;
+    color: #d8dbe9;
+    text-decoration: none;
+    border-radius: 20px;
+    margin: auto;
+    font-family: sans-serif;
+    font-size: 25px;
+   
+}
+
+#contact form button:hover {
+    transition: 0.1s;
+    box-shadow: 0 0 18px 5px #cf9ff0ad;
+    transform: translateY(3px);
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0 , 1fr);
+    width: 100%;
+    height: 20vw;
+    margin-top: 50px;
+    justify-items: center;
+}
+
+footer address button { 
+    background-color: #910ce97c;
+    color: #e4e7f3;
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 5px;
+    margin: 30px;
+    font-size: 20px;
+    padding: 20px;
+   
+}
+footer address button:hover {
+    transition: 0.1s;
+    box-shadow: 0 0 18px 5px #910ce97c;
+    transform: translateY(3px);
+}
+
+
+
+footer .social-links {
+   
+    display: flex;
+    flex-direction: row;
+    
+}
+
+
+
+@media (max-width:1200px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .logo{
+        font-size: 30px;
+    }
+
+    
+
+    #home {
+        display: grid;
+        grid-template-columns: auto;
+        min-height: 100vh;
+        height: auto;
+        justify-content: center;
+        align-items: center;  
+    }
+
+    #home img {
+    margin: 0 auto;
+    max-width: 90%;
+    }
+    #about {
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+        min-width: 100vw;
+        
+        align-items: center;
+    
+    }
+
+    #about h2 {
+        font-size:xx-large;
+        top: 0;
+    }
+
+    #about img{ 
+        min-width: 90%;    
+    }
+
+    #about article{
+        max-width: 90%;
+        
+    }
+
+    #skills {
+    width: 100%;
+    box-sizing: border-box;
+    justify-items: center;
+    }
+
+  .progress {
+       display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+        justify-items: center;
+  }
+
+    .progress li {
+        height: 260px;
+    }
+
+    .progress-ring {
+        width: 160px;
+        height: 160px;
+    }
+
+    .progress-ring::before {
+        inset: 14px;
+    }
+
+      #services {
+        /* Changes from 4 columns to 1 full-width column */
+        grid-template-columns: 1fr;
+        grid-template-rows: auto; /* Let rows size themselves naturally */
+        justify-items: center;
+       
+    }
+
+    #services header {
+        /* Ensure the header resets to take just the single column */
+        grid-column: 1; 
+    }
+
+    #services .card {
+        /* Ensure cards fill the screen width on mobile */
+        width: 100px;
+        min-width: 350px;
+        height: auto;
+        min-height: 600px; /* Optional: let cards grow with content on mobile */
+        margin-bottom: 20px; /* Space between stacked cards */
+    }
+    #services .card a {
+        /* Ensure cards fill the screen width on mobile */
+       font-family: sans-serif;
+       font-size: 20px;
+       color: white;
+       padding: 10px;
+    }
+
+    #projects {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto; /* Let rows size themselves naturally */
+        justify-items: center;
+    }
+
+     #projects header {
+        /* Ensure the header resets to take just the single column */
+        grid-column: 1; 
+        justify-self: center;
+    
+    }
+
+  
+
+    #projects .project-card{
+    
+    width: 300;
+    min-width: 300px;
+    height: auto;
+    min-height: 90%; /* Optional: let cards grow with content on mobile */
+    margin-bottom: 20px; 
+    cursor: pointer;
+    
+    }
+
+    #contact {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto; /* Let rows size themselves naturally */
+        justify-items: center;
+        min-height: 0;
+        width: 100%;
+        height: auto;
+    }
+
+    #contact header{
+    justify-self: center;
+    }
+
+    #contact form {
+    width: 300px;      /* Take up most of the screen */
+    max-width: 350px; /* But don't exceed your original size */
+    height: auto;
+    min-height: 90%; 
+    margin-bottom: 20px;     /* 75vh might be too tall for mobile screens */
+}
+
+footer {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto; /* Let rows size themselves naturally */
+        justify-items: center;
+}
+
+}
+
